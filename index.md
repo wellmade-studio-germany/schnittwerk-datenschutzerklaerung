@@ -1,6 +1,3 @@
-# Datenschutzerklärung
-Datenschutzerklärung für Schnittwerk, eine Android-App zum Schneiden und Bearbeiten von Musik.
-
 ## Datenschutzerklärung für die App „Schnittwerk“
 
 Stand: \[11.12.2026\] · gilt für Schnittwerk ab Version 1.0 für Android
