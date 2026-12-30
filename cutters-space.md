@@ -1,6 +1,6 @@
 # Datenschutzerklärung für die Apps „Cutters Space“ und „Cutters Space Pro“
 
-Stand: 29.12.2026 · gilt für Cutters Space (kostenlos, `de.cuttersspace.free`) und Cutters Space Pro (kostenpflichtig, `de.cuttersspace.pro`) ab Version 1.23 für Android
+Stand: 30.12.2026 · gilt für Cutters Space (kostenlos, `de.cuttersspace.free`) und Cutters Space Pro (kostenpflichtig, `de.cuttersspace.pro`) ab Version 1.23 für Android
 
 Soweit nicht anders angegeben, gelten alle Angaben für beide Apps gleichermaßen.
 
@@ -32,6 +32,8 @@ Projekte, importierte und aufgenommene Audiodateien sowie Vorschaubilder werden 
 
 Exporte werden im Ordner „Dokumente“ des Geräts gespeichert. Dort bleiben sie auch nach einer Deinstallation der App erhalten, bis sie gelöscht werden.
 
+Auf Wunsch speichert die App ein Musikstück als MP3 im Ordner „Klingeltöne“ des Geräts. Auch dort bleibt es nach einer Deinstallation erhalten, bis es gelöscht wird.
+
 Beim Teilen eines Exports (z. B. WAV oder MP3) oder einer Projektdatei (.cuttersspace) öffnet die App das Android-Teilen-Menü. Die Datei wird nur an die dort ausgewählte App oder den ausgewählten Dienst übergeben (z. B. E-Mail, Messenger, Cloud-Speicher). Für die weitere Verarbeitung ist der jeweilige Anbieter verantwortlich; es gelten dessen Datenschutzbestimmungen. Unter Android 8 und 9 fragt die App für das Speichern von Exporten nach der Speicherberechtigung.
 
 Umgekehrt können Audiodateien und Projektdateien aus anderen Apps an die App geteilt oder mit ihr geöffnet werden. Sie werden dann in ein Projekt auf dem Gerät übernommen.
@@ -44,7 +46,8 @@ Android kann App-Daten im Rahmen der Google-Datensicherung sichern, sofern diese
 
 - Mikrofon (RECORD\_AUDIO, MODIFY\_AUDIO\_SETTINGS): nur für die Aufnahmefunktion und das Stimmgerät, siehe Abschnitt 3.
 - Speicher (WRITE\_EXTERNAL\_STORAGE, nur Android 8 und 9): zum Speichern von Exporten, siehe Abschnitt 5.
-- Internet (INTERNET): wird vom verwendeten App-Framework (Capacitor) standardmäßig eingetragen. Die App baut keine Verbindungen zu Servern auf und lädt keine Inhalte aus dem Internet nach. In Cutters Space öffnet der Knopf „Im Play Store ansehen“ auf Wunsch die Seite von Cutters Space Pro in Google Play.
+- Systemeinstellungen ändern (WRITE\_SETTINGS): nur, um auf Wunsch ein Musikstück als Klingelton einzustellen. Die Erlaubnis ist freiwillig.
+- Internet (INTERNET): wird vom verwendeten App-Framework (Capacitor) standardmäßig eingetragen. Die App baut keine Verbindungen zu Servern auf und lädt keine Inhalte aus dem Internet nach. In Cutters Space öffnet der Knopf „Im Play Store ansehen“ auf Wunsch die Seite von Cutters Space Pro in Google Play. Der Link zur Datenschutzerklärung öffnet diese Seite im Browser.
 
 ### 8. Kauf und Installation über Google Play
 
